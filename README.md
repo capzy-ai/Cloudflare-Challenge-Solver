@@ -6,16 +6,16 @@
 
 **Bypass Cloudflare's full-page 'Just a moment...' interstitial. Returns the cf_clearance cookie.**
 
-[![Solve cost](https://img.shields.io/badge/from-%240.001%20%2F%20solve-%23ff5d2a)](https://capzy.ai/pricing)
-[![Speed](https://img.shields.io/badge/avg%20solve-~10%20seconds-%2322c55e)](https://capzy.ai/products/cloudflare-challenge)
+[![Solve cost](https://img.shields.io/badge/from-%240.001%20%2F%20solve-%23ff5d2a)](https://capzy.ai/solvers)
+[![Speed](https://img.shields.io/badge/avg%20solve-~10%20seconds-%2322c55e)](https://capzy.ai/solvers/cloudflare-challenge)
 [![Uptime](https://img.shields.io/badge/uptime-99.9%25-%2322c55e)](https://capzy.ai/status)
 [![License: MIT](https://img.shields.io/badge/license-MIT-%23ff5d2a)](LICENSE)
 
-[Live Demo](https://capzy.ai/products/cloudflare-challenge/demo) ·
+[Live Demo](https://capzy.ai/solvers/cloudflare-challenge/demo) ·
 [Get Free $0.10 Credit](https://capzy.ai/auth/register) ·
 [Dashboard](https://capzy.ai/dashboard) ·
 [Full Docs](https://capzy.ai/docs) ·
-[Pricing](https://capzy.ai/pricing)
+[Pricing](https://capzy.ai/solvers)
 
 </div>
 
@@ -172,7 +172,7 @@ Set Cookie: cf_clearance=<value> (plus the other returned cookies) on your HTTP 
 ## Other captcha types
 
 Capzy solves 25+ captcha types. Full catalog at
-[capzy.ai/pricing](https://capzy.ai/pricing). Each type has its own
+[capzy.ai/solvers](https://capzy.ai/solvers). Each type has its own
 solver repo on [github.com/capzy-ai](https://github.com/capzy-ai).
 
 ## License
